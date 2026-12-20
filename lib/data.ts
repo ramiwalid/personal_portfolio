@@ -59,8 +59,8 @@ export const socials = [
 export const skills: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python", "Java", "C/C++", "SQL", "JavaScript", "TypeScript", "HTML/CSS", "Swift"] },
   { group: "Frontend & Web", items: ["React", "Next.js", "Vue.js", "Tailwind", "Bootstrap", "Node.js", "FastAPI", "Flask", "Spring Boot"] },
-  { group: "AI / Agentic", items: ["LangGraph", "Promptfoo", "Playwright", "browser-use", "Agentic AI", "LLM Agents", "Pandas", "Machine Learning"] },
-  { group: "Cloud & DevOps", items: ["AWS (EC2)", "Google Cloud", "Docker", "Git", "CI/CD", "Harness", "GitLab", "Linux/Bash"] },
+  { group: "AI / Agentic", items: ["LangGraph", "Promptfoo", "Playwright", "browser-use", "Agentic AI", "LLM Agents", "Pandas", "Machine Learning", "Claude API"] },
+  { group: "Cloud, Database & DevOps", items: ["AWS (EC2, DynamoDB)", "Google Cloud", "PostgreSQL", "Docker", "Git", "CI/CD", "Harness", "GitLab", "Linux/Bash", "pgvector"] },
   { group: "Concepts", items: ["AI Security", "Prompt Injection", "Red-Teaming", "RESTful APIs", "OOP", "Agile", "Software Testing"] },
 ];
 
