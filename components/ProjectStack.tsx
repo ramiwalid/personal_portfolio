@@ -55,7 +55,7 @@ export default function ProjectStack({ projects }: { projects: Project[] }) {
             </ul>
             {p.href && (
               <a className="arrow-link" href={p.href} target="_blank" rel="noreferrer" data-cursor="Open">
-                View on GitHub ↗
+                View this project ↗
               </a>
             )}
           </SpotlightCard>

@@ -87,7 +87,8 @@ export const projects: Project[] = [
 			"Engineered a hybrid search over 535k USDA foods combining trigram typo tolerance, vector embeddings, and per-user reranking, with tiered partial indexes keeping queries under 100ms",
 			"Designed a tool-calling LLM agent that parses free-text meals but never computes numbers: replies citing figures no tool returned are rejected, and an eval suite benchmarks food-matching accuracy and calorie error (96% food match accuracy, 18 kcal MAE)"
 		],
-		tags: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL (pgvector)", "Claude API", "Vercel", "Neon"]
+		tags: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL (pgvector)", "Claude API", "Vercel", "Neon"],
+		href: "https://usekalmo.app"
 	},
   {
     title: "Fiserv Goals Tracker",
