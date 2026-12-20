@@ -33,6 +33,8 @@ export const aboutGroups: { title: string; points: string[] }[] = [
   {
     title: "What I've done",
     points: [
+	    "Discovered a critical attack on web-browsing AI agents, leading to ~7x increase in token consumption and ~3.4x increase in latency", 
+	    "Publishing 2 papers in the AI security field in 2027.",
       "Shipped an internal AI-agent vulnerability remediation tool at Fiserv across the entire Software Development infrastructure",
       "Cut Harness deployment time for production CI/CD pipelines by 85%, saving 20 hours a week",
       "Developed and deployed web application for Fiserv SWEs and executive leadership to track deliverables, learnings, commits, etc. for performance tracking.",
@@ -60,7 +62,7 @@ export const skills: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python", "Java", "C/C++", "SQL", "JavaScript", "TypeScript", "HTML/CSS", "Swift"] },
   { group: "Frontend & Web", items: ["React", "Next.js", "Vue.js", "Tailwind", "Bootstrap", "Node.js", "FastAPI", "Flask", "Spring Boot"] },
   { group: "AI / Agentic", items: ["LangGraph", "Promptfoo", "Playwright", "browser-use", "Agentic AI", "LLM Agents", "Pandas", "Machine Learning", "Claude API"] },
-  { group: "Cloud, Database & DevOps", items: ["AWS (EC2, DynamoDB)", "Google Cloud", "PostgreSQL", "Docker", "Git", "CI/CD", "Harness", "GitLab", "Linux/Bash", "pgvector"] },
+  { group: "Cloud, Database & DevOps", items: ["AWS (EC2, DynamoDB)", "Google Cloud", "PostgreSQL", "Docker", "Git", "CI/CD", "Harness", "GitLab", "Linux/Bash", "pgvector", "Neon"] },
   { group: "Concepts", items: ["AI Security", "Prompt Injection", "Red-Teaming", "RESTful APIs", "OOP", "Agile", "Software Testing"] },
 ];
 
@@ -75,6 +77,18 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+	{
+		title: "Kalmo",
+		kind: "Nutrition Diary",
+		period: "Present",
+		description: "Kalmo is an adaptive calorie tracker that adjusts your daily targets and calculates your TDEE from your actual weight trend",
+		points: [
+			"Deployed a mobile-first PWA that adapts calorie targets from logged intake and weight trends, using a Kalman filter to separate true weight change from daily water fluctuation",
+			"Engineered a hybrid search over 535k USDA foods combining trigram typo tolerance, vector embeddings, and per-user reranking, with tiered partial indexes keeping queries under 100ms",
+			"Designed a tool-calling LLM agent that parses free-text meals but never computes numbers: replies citing figures no tool returned are rejected, and an eval suite benchmarks food-matching accuracy and calorie error (96% food match accuracy, 18 kcal MAE)"
+		],
+		tags: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL (pgvector)", "Claude API", "Vercel", "Neon"]
+	},
   {
     title: "Fiserv Goals Tracker",
     kind: "Full-stack · Fiserv",
@@ -101,7 +115,7 @@ export const projects: Project[] = [
     tags: ["Java", "Spring Boot", "Maven", "AI Agents", "GitLab"],
   },
   {
-    title: "Prompt-Injection Eval Framework",
+    title: "Telchines - Prompt-Injection Eval Framework",
     kind: "Research · NJIT",
     period: "Sep 2026 — Present",
     description: "A fully agentic framework that red-teams web-browsing AI agents against indirect prompt injection.",
